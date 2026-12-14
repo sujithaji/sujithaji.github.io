@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d19">
+  <meta name="description" content="Sujith Aji — Infrastructure and DevOps Engineer. Cloud, automation, Linux, containers and Kubernetes.">
+  <title>Sujith Aji | Infrastructure & DevOps Engineer</title>
+  <style>
+    :root{--bg:#080d19;--panel:#101a2b;--panel2:#0c1423;--text:#eef4ff;--muted:#9baac2;--cyan:#57d7ff;--blue:#668cff;--line:rgba(160,190,230,.15);--gold:#ffc95c}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(ellipse at 78% 8%,rgba(55,105,190,.17),transparent 34%),radial-gradient(ellipse at 10% 40%,rgba(31,160,190,.10),transparent 28%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;overflow-x:hidden}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.topbar{position:sticky;top:0;z-index:10;background:rgba(8,13,25,.78);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.4px;font-size:1.08rem}.brand span{color:var(--cyan)}.navlinks{display:flex;gap:28px;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:var(--cyan)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px 12px;border-radius:9px}
+    .hero{min-height:680px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:55px;padding:76px 0 88px;position:relative}.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(87,215,255,.25);background:rgba(87,215,255,.07);color:#a9eaff;border-radius:999px;padding:7px 13px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}.pulse{width:7px;height:7px;border-radius:50%;background:#6cf0b1;box-shadow:0 0 0 5px rgba(108,240,177,.12);animation:pulse 1.8s infinite}.hero h1{font-size:clamp(2.8rem,6vw,5.2rem);line-height:1.04;letter-spacing:-.055em;margin:23px 0 18px}.gradient{background:linear-gradient(100deg,#fff 5%,#7ce1ff 48%,#8b9dff 95%);-webkit-background-clip:text;background-clip:text;color:transparent}.role{font-size:clamp(1.1rem,2vw,1.45rem);font-weight:650;color:#cbd8ed;margin-bottom:16px}.intro{color:var(--muted);font-size:1.04rem;max-width:610px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;gap:9px;padding:12px 19px;border-radius:10px;font-weight:700;font-size:.92rem;transition:.25s;border:1px solid var(--line)}.btn.primary{background:linear-gradient(110deg,#39c7ed,#668cff);color:#07111e;border:0;box-shadow:0 10px 30px rgba(65,174,235,.2)}.btn:hover{transform:translateY(-3px)}.btn.secondary:hover{border-color:var(--cyan);color:var(--cyan)}
+    .portrait-wrap{position:relative;max-width:410px;margin:auto;animation:float 6s ease-in-out infinite}.portrait-wrap:before{content:"";position:absolute;inset:9% -8% -5% 8%;border:1px solid rgba(87,215,255,.42);border-radius:30px;transform:rotate(7deg)}.portrait-wrap:after{content:"";position:absolute;inset:-5% 8% 8% -8%;border:1px solid rgba(102,140,255,.35);border-radius:30px;transform:rotate(-6deg)}.portrait{width:100%;height:510px;object-fit:cover;object-position:43% 28%;border-radius:26px;position:relative;z-index:1;border:1px solid rgba(255,255,255,.15);box-shadow:0 30px 90px rgba(0,0,0,.45)}.float-tag{position:absolute;z-index:2;background:rgba(13,25,43,.9);border:1px solid var(--line);backdrop-filter:blur(12px);padding:10px 14px;border-radius:12px;font-size:.82rem;box-shadow:0 12px 35px rgba(0,0,0,.3)}.tag-one{left:-40px;bottom:55px}.tag-two{right:-35px;top:55px;color:#ffe0a0}.spark{position:absolute;width:9px;height:9px;border-radius:2px;background:var(--cyan);filter:blur(.2px);animation:twinkle 3s infinite}.s1{top:4%;left:4%}.s2{right:1%;bottom:17%;background:var(--gold);animation-delay:1s}
+    section{padding:82px 0}.section-head{margin-bottom:34px}.kicker{color:var(--cyan);font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.section-head h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em;margin:7px 0}.section-head p{color:var(--muted);max-width:650px;margin:0}.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}.card{background:linear-gradient(145deg,rgba(20,33,54,.92),rgba(12,20,35,.92));border:1px solid var(--line);border-radius:18px;padding:27px;transition:transform .3s,border-color .3s}.card:hover{transform:translateY(-5px);border-color:rgba(87,215,255,.4)}.card p{color:var(--muted);margin:0}.stats{display:grid;grid-template-columns:1fr 1fr;gap:13px}.stat{padding:20px;border-radius:14px;background:rgba(255,255,255,.035);border:1px solid var(--line)}.stat strong{display:block;font-size:1.55rem;color:var(--cyan)}.stat span{font-size:.82rem;color:var(--muted)}
+    .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill-card h3{margin:0 0 13px;font-size:1.03rem}.skill-card .ico{font-size:1.35rem;margin-bottom:10px}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{font-size:.78rem;color:#c6d5ea;padding:6px 10px;border-radius:7px;background:rgba(118,157,210,.1);border:1px solid rgba(150,180,220,.12)}
+    .experience{display:grid;grid-template-columns:180px 1fr;gap:25px}.timeline-label{color:var(--cyan);font-size:.84rem;font-weight:700}.experience h3{margin:0 0 8px}.experience p{color:var(--muted);margin:0}.bullet-list{padding-left:18px;color:var(--muted);margin:15px 0 0}.bullet-list li{margin:7px 0}
+    .cert{display:flex;align-items:center;gap:20px}.cert-icon{width:62px;height:62px;display:grid;place-items:center;border-radius:16px;background:rgba(255,201,92,.12);font-size:1.8rem}.cert h3{margin:0}.cert p{color:var(--muted);margin:4px 0 0}
+    .contact-card{display:flex;align-items:center;justify-content:space-between;gap:25px;background:linear-gradient(110deg,rgba(37,122,163,.2),rgba(91,105,194,.18));border:1px solid rgba(87,215,255,.22);border-radius:20px;padding:35px}.contact-card h2{margin:0 0 7px;font-size:2rem}.contact-card p{margin:0;color:var(--muted)}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:#74839c;font-size:.82rem}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}@keyframes pulse{50%{box-shadow:0 0 0 9px rgba(108,240,177,0)}}@keyframes twinkle{0%,100%{opacity:.3;transform:scale(.7)}50%{opacity:1;transform:scale(1.35)}}
+    @media(max-width:850px){.hero{grid-template-columns:1fr;gap:55px;padding-top:60px;text-align:center}.hero-copy{display:flex;flex-direction:column;align-items:center}.portrait-wrap{width:min(75%,370px)}.portrait{height:430px}.about-grid{grid-template-columns:1fr}.skills-grid{grid-template-columns:repeat(2,1fr)}.tag-one{left:-25px}.tag-two{right:-25px}}
+    @media(max-width:560px){.wrap{width:min(100% - 30px,1120px)}nav{height:64px}.menu{display:block}.navlinks{display:none;position:absolute;top:64px;left:0;right:0;padding:18px 22px;background:#0c1423;border-bottom:1px solid var(--line);flex-direction:column;gap:15px}.navlinks.open{display:flex}.hero{min-height:auto;padding:55px 0 65px}.hero h1{font-size:3.05rem}.portrait-wrap{width:78%}.portrait{height:360px}.float-tag{font-size:.72rem}.skills-grid{grid-template-columns:1fr}.experience{grid-template-columns:1fr;gap:8px}section{padding:62px 0}.contact-card{align-items:flex-start;flex-direction:column;padding:26px}.stats{gap:9px}.stat{padding:15px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+<header class="topbar"><div class="wrap"><nav>
+  <a class="brand" href="#home">SUJITH<span>.</span></a>
+  <button class="menu" id="menuBtn" aria-label="Toggle navigation">☰</button>
+  <div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#certification">Certification</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+<main>
+  <div class="wrap hero" id="home">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="pulse"></span> Infrastructure • Cloud • Automation</div>
+      <h1>Hi, I'm <span class="gradient">Sujith Aji.</span></h1>
+      <div class="role">Infrastructure &amp; DevOps Engineer</div>
+      <p class="intro">I build, automate and maintain reliable infrastructure — from Linux systems and cloud platforms to containerized workloads and Kubernetes environments. I enjoy turning operational challenges into stable, repeatable solutions.</p>
+      <div class="actions"><a class="btn primary" href="#contact">Let's connect <span>↗</span></a><a class="btn secondary" href="#skills">Explore my skills <span>↓</span></a></div>
+    </div>
+    <div class="portrait-wrap">
+      <span class="spark s1"></span><span class="spark s2"></span>
+      <img class="portrait" src="profile.webp" alt="Portrait of Sujith Aji">
+      <div class="float-tag tag-one">☁️ Cloud &amp; Infrastructure</div><div class="float-tag tag-two">🏅 AWS Solutions Architect</div>
+    </div>
+  </div>
+  <section id="about"><div class="wrap">
+    <div class="section-head reveal"><div class="kicker">01 / About me</div><h2>Keeping infrastructure <span class="gradient">running smoothly.</span></h2><p>A hands-on technology professional focused on dependable systems, cloud infrastructure and practical automation.</p></div>
+    <div class="about-grid">
+      <div class="card reveal"><p>My work spans Linux and Windows administration, cloud services, networking, container platforms and CI/CD workflows. I support environments across their lifecycle — provisioning, deployment, troubleshooting, security and ongoing operations. I value clear documentation, automation and learning technologies that make infrastructure more resilient.</p></div>
+      <div class="stats reveal"><div class="stat"><strong>4+ yrs</strong><span>IT / Infrastructure experience</span></div><div class="stat"><strong>Cloud</strong><span>AWS • Azure • OCI</span></div><div class="stat"><strong>Containers</strong><span>Docker • Kubernetes • OKD</span></div><div class="stat"><strong>Automation</strong><span>Terraform • CI/CD • GitOps</span></div></div>
+    </div>
+  </div></section>
+  <section id="skills"><div class="wrap">
+    <div class="section-head reveal"><div class="kicker">02 / Technical toolkit</div><h2>Tools I work <span class="gradient">with.</span></h2><p>A practical mix of infrastructure, cloud-native and automation technologies.</p></div>
+    <div class="skills-grid">
+      <article class="card skill-card reveal"><div class="ico">☁️</div><h3>Cloud Platforms</h3><div class="chips"><span class="chip">AWS</span><span class="chip">Azure</span><span class="chip">Oracle Cloud (OCI)</span><span class="chip">GCP Registry</span></div></article>
+      <article class="card skill-card reveal"><div class="ico">🐧</div><h3>Systems &amp; Networking</h3><div class="chips"><span class="chip">Linux</span><span class="chip">Windows Server</span><span class="chip">Active Directory</span><span class="chip">DNS / VPN</span><span class="chip">Nginx</span><span class="chip">SSL/TLS</span></div></article>
+      <article class="card skill-card reveal"><div class="ico">📦</div><h3>Containers &amp; Orchestration</h3><div class="chips"><span class="chip">Docker</span><span class="chip">Docker Compose</span><span class="chip">Kubernetes</span><span class="chip">OKD</span><span class="chip">OpenShift</span><span class="chip">OKE</span></div></article>
+      <article class="card skill-card reveal"><div class="ico">⚙️</div><h3>Infrastructure as Code</h3><div class="chips"><span class="chip">Terraform</span><span class="chip">AWS CLI</span><span class="chip">Azure CLI</span><span class="chip">OCI CLI</span></div></article>
+      <article class="card skill-card reveal"><div class="ico">🔁</div><h3>CI/CD &amp; GitOps</h3><div class="chips"><span class="chip">Azure DevOps</span><span class="chip">GitLab</span><span class="chip">Argo CD</span><span class="chip">Git</span><span class="chip">Helm</span><span class="chip">SonarQube</span></div></article>
+      <article class="card skill-card reveal"><div class="ico">🛡️</div><h3>Security &amp; Operations</h3><div class="chips"><span class="chip">Trivy</span><span class="chip">CrowdStrike</span><span class="chip">Firewall</span><span class="chip">Backup</span><span class="chip">Monitoring</span><span class="chip">Troubleshooting</span></div></article>
+    </div>
+  </div></section>
+  <section id="experience"><div class="wrap">
+    <div class="section-head reveal"><div class="kicker">03 / What I do</div><h2>Infrastructure in <span class="gradient">action.</span></h2></div>
+    <div class="card experience reveal">
+      <div class="timeline-label">Infrastructure &amp;<br>DevOps Operations</div>
+      <div><h3>Systems administration, cloud and platform engineering</h3><p>Hands-on responsibilities and project work include:</p><ul class="bullet-list"><li>Provisioning and maintaining Linux servers, virtual machines and cloud resources.</li><li>Deploying and supporting containerized applications on Docker and Kubernetes / OKD platforms.</li><li>Managing CI/CD pipelines, GitOps workflows and application delivery.</li><li>Working with networking, load balancers, private endpoints, VPNs, firewalls and SSL certificates.</li><li>Supporting identity services, access management, backups, vulnerability scanning and operational troubleshooting.</li></ul></div>
+    </div>
+  </div></section>
+  <section id="certification"><div class="wrap">
+    <div class="section-head reveal"><div class="kicker">04 / Certification</div><h2>Learning with <span class="gradient">purpose.</span></h2></div>
+    <div class="card cert reveal"><div class="cert-icon">🏅</div><div><h3>AWS Certified Solutions Architect – Associate</h3><p>Cloud architecture, resilient design and AWS best practices.</p></div></div>
+  </div></section>
+  <section id="contact"><div class="wrap">
+    <div class="contact-card reveal"><div><div class="kicker">05 / Contact</div><h2>Let's build something reliable.</h2><p>Open to connecting with infrastructure, cloud and DevOps professionals.</p></div><a class="btn primary" href="https://www.linkedin.com/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a></div>
+  </div></section>
+</main>
+<footer><div class="wrap footer-inner"><span>© <span id="year"></span> Sujith Aji. Built with HTML, CSS &amp; JavaScript.</span><span>Infrastructure • Cloud • DevOps</span></div></footer>
+<script>
+  const menuBtn=document.getElementById('menuBtn'), nav=document.getElementById('navlinks');
+  menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+  document.getElementById('year').textContent=new Date().getFullYear();
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
