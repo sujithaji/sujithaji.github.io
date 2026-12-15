@@ -18,6 +18,9 @@ h1{margin:0;font-size:clamp(3.2rem,10vw,6.4rem);line-height:1.05;letter-spacing:
 .terminal{width:fit-content;max-width:100%;margin:0 auto 34px;padding:12px 18px;border:1px solid #85aadc2b;border-radius:10px;background:#091122c9;color:#8da4c3;font:13px Consolas,monospace}.prompt{color:#56e6ba}.cursor{display:inline-block;width:7px;height:15px;margin-left:4px;vertical-align:-3px;background:#5de5ff;animation:blink .8s steps(2,start) infinite}
 .btn{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:0 26px;border:1px solid #9bf1ff99;border-radius:12px;color:#06111d;background:linear-gradient(110deg,#56e4ff,#8b9dff);box-shadow:0 0 24px #43d1ff40,0 12px 35px #357dff30;font-size:15px;font-weight:800;text-decoration:none;transition:.25s}
 .btn:hover{transform:translateY(-4px) scale(1.03);filter:brightness(1.08);box-shadow:0 0 38px #43d1ff70,0 18px 45px #357dff40}.btn:focus-visible{outline:3px solid white;outline-offset:5px}.arrow{font-size:20px;transition:.25s}.btn:hover .arrow{transform:translate(3px,-3px)}
+.button-row{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:14px}
+.btn-resume{color:#f4f7ff;background:linear-gradient(110deg,#ff647c,#bd4d9b);border-color:#ff9aaa99;box-shadow:0 0 24px #ff547440,0 12px 35px #a7357030}
+.btn-resume:hover{box-shadow:0 0 38px #ff547470,0 18px 45px #a7357040}
 .tags{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin-top:45px}.tags span{padding:6px 11px;border:1px solid #91a edc26;border-radius:7px;color:#8498b7;background:#ffffff08;font:11px Consolas,monospace;animation:tag 4s ease-in-out infinite}.tags span:nth-child(2n){animation-delay:-.8s}.tags span:nth-child(3n){animation-delay:-1.6s}
 @keyframes enter{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}@keyframes blink{50%{opacity:.25}}@keyframes shine{to{filter:drop-shadow(0 0 17px #47d5ff40)}}@keyframes float{to{transform:translate(70px,55px) scale(1.18)}}@keyframes grid{to{background-position:48px 48px}}@keyframes orbit{50%{opacity:.4;transform:scale(1.06)}}@keyframes tag{50%{transform:translateY(-4px)}}
 @media(max-width:600px){main{padding:35px 10px}.orbit{width:350px;height:350px}.tags{margin-top:35px}}
@@ -31,7 +34,10 @@ h1{margin:0;font-size:clamp(3.2rem,10vw,6.4rem);line-height:1.05;letter-spacing:
   <h1>Hey, I'm Sujith. Let's Build the Cloud ☁️💭</h1>
   <p class="subtitle">Welcome to my little corner of the internet.<br>Infrastructure, cloud and DevOps — building things that keep the digital world running.</p>
   <div class="terminal"><span class="prompt">sujith@devops:~$</span> ./launch-portfolio.sh<span class="cursor"></span></div>
-  <a class="btn" href="https://sujithaji.github.io/portfolio/" target="_blank" rel="noopener noreferrer">View Sujith Portfolio <span class="arrow">↗</span></a>
+  <div class="button-row">
+    <a class="btn" href="https://sujithaji.github.io/portfolio/" target="_blank" rel="noopener noreferrer">View Sujith Portfolio <span class="arrow">↗</span></a>
+    <a class="btn btn-resume" href="https://sujithaji.github.io/resume/" target="_blank" rel="noopener noreferrer">View My Resume <span class="arrow">↗</span></a>
+  </div>
   <div class="tags"><span>LINUX</span><span>AWS</span><span>DOCKER</span><span>KUBERNETES</span><span>TERRAFORM</span><span>CI/CD</span><span>GITOPS</span></div>
 </main>
 </body>
